@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use SCAR in published research, please cite the preprint below."
+title: "SCAR: Sequences + Controlled mutations + Ancient damage + fRagmentation"
+type: software
+authors:
+  - family-names: Hartmann
+    given-names: Mads
+  - family-names: Westbury
+    given-names: Michael V.
+version: 1.0.3
+license: MIT
+repository-code: "https://github.com/Madshartmann1/SCAR"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22789736
+    description: "Zenodo archive of the SCAR version described in the preprint"
+preferred-citation:
+  type: article
+  title: "SCAR: Controlled mutations, ancient DNA damage, and fragmentation of fasta and fastq sequences"
+  authors:
+    - family-names: Hartmann
+      given-names: Mads
+    - family-names: Westbury
+      given-names: Michael V.
+  journal: bioRxiv
+  year: 2026
+  month: 9
+  doi: 10.64898/2026.09.24.754018
+  url: "https://www.biorxiv.org/content/10.64898/2026.09.24.754018v1"

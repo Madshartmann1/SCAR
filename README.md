@@ -630,11 +630,19 @@ gunzip -c reads.fastq.gz > reads.fastq
 
 ## Citation
 
-If you use this tool in published research, please cite this repository:
+If you use SCAR in published research, please cite the preprint:
 
-```
-SCAR: Sequences + Controlled mutations + Ancient damage + fRagmentation
-https://github.com/Madshartmann1/SCAR
+> Hartmann, M., & Westbury, M. V. (2026). SCAR: Controlled mutations, ancient DNA damage, and fragmentation of fasta and fastq sequences. *bioRxiv*. https://doi.org/10.64898/2026.09.24.754018
+
+```bibtex
+@article{hartmann2026scar,
+  title   = {{SCAR}: Controlled mutations, ancient {DNA} damage, and fragmentation of fasta and fastq sequences},
+  author  = {Hartmann, Mads and Westbury, Michael V.},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.09.24.754018},
+  url     = {https://www.biorxiv.org/content/10.64898/2026.09.24.754018v1}
+}
 ```
 
 ## Contact
